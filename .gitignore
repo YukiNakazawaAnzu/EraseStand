@@ -1,0 +1,20 @@
+# 公開するもの以外はすべて除外する（ホワイトリスト方式）
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/build_release.ps1
+!/docs/
+!/src/
+/src/*
+!/src/EraseStand/
+!/src/README_開発.md
+
+# ビルド生成物・実行時のファイル
+bin/
+obj/
+*.user
+.vs/
+settings.json
+logs/
+output/

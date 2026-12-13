@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Disclaimer_Title" xml:space="preserve"><value>Disclaimer</value></data>
+  <data name="Disclaimer_Body" xml:space="preserve"><value>EraseStand overwrites and destroys all data on the disks you select. This cannot be undone.
+
+- Provided "AS IS" without warranty of any kind (MIT License). The author is not liable for any data loss or damage.
+- Erasure follows the Clear method of NIST SP 800-88 Rev.2. It is not certified by any third party.
+- Overwriting may not reach SSD spare areas or areas hidden by HPA/DCO.
+- This is a public beta (0.9.3). Use it only on disks you have confirmed hold nothing you need.
+- Before erasing, always check the disk number, capacity, model and volumes.
+
+Do you agree and continue?</value></data>
+  <data name="Err_Settings" xml:space="preserve"><value>settings.json could not be read, so the app will not start (to avoid losing the protected-disk list).
+
+{0}
+
+{1}</value></data>
+  <data name="Err_NotAdmin" xml:space="preserve"><value>Administrator rights are required.</value></data>
+  <data name="Err_BaseDirNotWritable" xml:space="preserve"><value>Cannot write to the folder of this program. Move the folder to a writable location (not under Program Files or a read-only place).
+
+{0}
+
+{1}</value></data>
+  <data name="Err_Enumerate" xml:space="preserve"><value>Could not list the disks. For safety, no disk is shown.
+
+{0}</value></data>
+  <data name="Err_SaveSettings" xml:space="preserve"><value>Could not save settings.json.
+
+{0}</value></data>
+  <data name="Err_Log" xml:space="preserve"><value>Could not create the log file, so erasing will not start.
+
+{0}</value></data>
+  <data name="Lang_Label" xml:space="preserve"><value>Language</value></data>
+  <data name="Btn_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Header_Disks" xml:space="preserve"><value>Physical disks</value></data>
+  <data name="Col_No" xml:space="preserve"><value>No.</value></data>
+  <data name="Col_Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Col_Capacity" xml:space="preserve"><value>Capacity</value></data>
+  <data name="Col_Bus" xml:space="preserve"><value>Interface</value></data>
+  <data name="Col_Media" xml:space="preserve"><value>Type</value></data>
+  <data name="Col_System" xml:space="preserve"><value>System disk</value></data>
+  <data name="Col_Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Header_Details" xml:space="preserve"><value>Details</value></data>
+  <data name="Header_Options" xml:space="preserve"><value>Erase settings</value></data>
+  <data name="Btn_Protect" xml:space="preserve"><value>Protect this disk</value></data>
+  <data name="Btn_Unprotect" xml:space="preserve"><value>Remove protection</value></data>
+  <data name="Btn_Erase" xml:space="preserve"><value>Erase...</value></data>
+  <data name="Btn_Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Btn_OpenLogs" xml:space="preserve"><value>Open logs</value></data>
+  <data name="Opt_Method" xml:space="preserve"><value>Method: NIST SP 800-88 Clear (single overwrite pass + read-back verification)</value></data>
+  <data name="Opt_Pattern" xml:space="preserve"><value>Pattern</value></data>
+  <data name="Opt_PatternRandom" xml:space="preserve"><value>Seeded random (recommended)</value></data>
+  <data name="Opt_PatternZero" xml:space="preserve"><value>Zeros (0x00)</value></data>
+  <data name="Opt_Verify" xml:space="preserve"><value>Verification</value></data>
+  <data name="Opt_VerifyFull" xml:space="preserve"><value>Read back the entire disk</value></data>
+  <data name="Opt_VerifySample" xml:space="preserve"><value>Sample about 10%</value></data>
+  <data name="Opt_DryRun" xml:space="preserve"><value>Dry run (no writes)</value></data>
+  <data name="Opt_DryRunNote" xml:space="preserve"><value>Goes through selection, confirmation and identity checks, then only reads the disk.</value></data>
+  <data name="Phase_Preparing" xml:space="preserve"><value>Preparing (checking the disk again)</value></data>
+  <data name="Phase_Writing" xml:space="preserve"><value>Overwriting</value></data>
+  <data name="Phase_Verifying" xml:space="preserve"><value>Verifying (reading back)</value></data>
+  <data name="Phase_ReadTest" xml:space="preserve"><value>Read test (dry run)</value></data>
+  <data name="Phase_Finishing" xml:space="preserve"><value>Finishing</value></data>
+  <data name="Prog_Stats" xml:space="preserve"><value>{0}%   Speed {1}   Elapsed {2}   Remaining {3}
+Write errors {4} / Read errors {5} / Mismatches {6} (sectors)</value></data>
+  <data name="Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="No" xml:space="preserve"><value>No</value></data>
+  <data name="Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Media_HDD" xml:space="preserve"><value>HDD</value></data>
+  <data name="Media_Flash" xml:space="preserve"><value>SSD / flash</value></data>
+  <data name="Status_Excluded" xml:space="preserve"><value>Excluded: {0}</value></data>
+  <data name="Status_Protected" xml:space="preserve"><value>Protected (cannot be selected)</value></data>
+  <data name="Status_Selectable" xml:space="preserve"><value>Selectable</value></data>
+  <data name="Status_DevAllowed" xml:space="preserve"><value>write allowed (dev)</value></data>
+  <data name="Ex_System" xml:space="preserve"><value>system disk</value></data>
+  <data name="Ex_Boot" xml:space="preserve"><value>boot disk</value></data>
+  <data name="Ex_Critical" xml:space="preserve"><value>holds Windows, a page file, this app or its logs</value></data>
+  <data name="Ex_BusType" xml:space="preserve"><value>unsupported interface</value></data>
+  <data name="Ex_StorageSpaces" xml:space="preserve"><value>Storage Spaces member</value></data>
+  <data name="Ex_Clustered" xml:space="preserve"><value>clustered disk</value></data>
+  <data name="Ex_QueryFailed" xml:space="preserve"><value>could not read disk information</value></data>
+  <data name="Ex_ReadOnly" xml:space="preserve"><value>read-only</value></data>
+  <data name="Ex_NoSerial" xml:space="preserve"><value>no serial number (cannot be identified)</value></data>
+  <data name="Ex_DuplicateSerial" xml:space="preserve"><value>serial number shared with another disk (multi-bay docks may report the same number for every drive; connect one drive at a time)</value></data>
+  <data name="Details_None" xml:space="preserve"><value>Select a disk to see its details.</value></data>
+  <data name="Details_Product" xml:space="preserve"><value>Product ID</value></data>
+  <data name="Details_Vendor" xml:space="preserve"><value>Vendor</value></data>
+  <data name="Details_Revision" xml:space="preserve"><value>Firmware</value></data>
+  <data name="Details_Serial" xml:space="preserve"><value>Serial number</value></data>
+  <data name="Details_Capacity" xml:space="preserve"><value>Capacity</value></data>
+  <data name="Details_Sector" xml:space="preserve"><value>Sector size</value></data>
+  <data name="Details_Offline" xml:space="preserve"><value>Offline</value></data>
+  <data name="Details_NasNote" xml:space="preserve"><value>This disk has Linux RAID/LVM partitions, as used by NAS units such as QNAP. Never erase a disk that is still part of a NAS.</value></data>
+  <data name="Details_Volumes" xml:space="preserve"><value>Volumes on this disk</value></data>
+  <data name="Details_NoVolumes" xml:space="preserve"><value>(no volumes Windows can read)</value></data>
+  <data name="Details_VolumeUsed" xml:space="preserve"><value>{0} used of {1}</value></data>
+  <data name="DevGuard_Status" xml:space="preserve"><value>Development guard: writing is allowed only to {0} disk(s) listed in devWriteAllowSerials of {1}. All other disks can only be dry-run.</value></data>
+  <data name="Msg_SelectDisk" xml:space="preserve"><value>Select a disk first.</value></data>
+  <data name="Msg_NoSerialProtect" xml:space="preserve"><value>This disk has no serial number, so it cannot be registered.</value></data>
+  <data name="Msg_AlreadyProtected" xml:space="preserve"><value>This disk is already protected.</value></data>
+  <data name="Msg_NotProtected" xml:space="preserve"><value>This disk is not protected.</value></data>
+  <data name="Protect_Confirm" xml:space="preserve"><value>Register this disk as protected? It will never be selectable for erasing.
+
+{0}
+Serial: {1}</value></data>
+  <data name="Unprotect_Confirm" xml:space="preserve"><value>Remove protection from this disk? It will become selectable for erasing.
+
+{0}
+Serial: {1}</value></data>
+  <data name="Msg_Excluded" xml:space="preserve"><value>This disk cannot be erased.
+
+{0}</value></data>
+  <data name="Msg_Protected" xml:space="preserve"><value>This disk is protected. Remove protection first if you really want to erase it.</value></data>
+  <data name="Result_Passed" xml:space="preserve"><value>PASSED: overwritten and verified with no errors.</value></data>
+  <data name="Result_Incomplete" xml:space="preserve"><value>INCOMPLETE: some sectors could not be written, read or verified. Do not treat this disk as erased.</value></data>
+  <data name="Result_Cancelled" xml:space="preserve"><value>CANCELLED: stopped by the user. The disk is not fully erased.</value></data>
+  <data name="Result_Failed" xml:space="preserve"><value>FAILED: stopped for safety or because of an error.</value></data>
+  <data name="Result_DryRunCompleted" xml:space="preserve"><value>DRY RUN COMPLETED: nothing was written.</value></data>
+  <data name="Result_Counts" xml:space="preserve"><value>Write errors {0} / Read errors {1} / Mismatches {2} (sectors)</value></data>
+  <data name="Result_Elapsed" xml:space="preserve"><value>Elapsed: {0}</value></data>
+  <data name="Result_Log" xml:space="preserve"><value>Log: {0}</value></data>
+  <data name="Confirm_Title" xml:space="preserve"><value>Confirm erase</value></data>
+  <data name="Confirm_DryRunBanner" xml:space="preserve"><value>DRY RUN: nothing will be written. The checks below are the same as a real erase.</value></data>
+  <data name="Confirm_Method" xml:space="preserve"><value>Method: NIST SP 800-88 Clear (single overwrite pass) / Pattern: {0} / Verification: {1}</value></data>
+  <data name="Confirm_SsdWarning" xml:space="preserve"><value>This looks like an SSD or flash device. Overwriting cannot reach spare areas inside the device, so old data may remain there. Purge (e.g. Secure Erase / Sanitize) is preferable for SSDs; it is not available in this version.</value></data>
+  <data name="Confirm_Execute" xml:space="preserve"><value>Start</value></data>
+  <data name="Confirm_Mismatch" xml:space="preserve"><value>The input does not match. Nothing was done.</value></data>
+  <data name="AppTitle" xml:space="preserve"><value>EraseStand 0.9.3 (public beta)</value></data>
+  <data name="Header_Progress" xml:space="preserve"><value>Progress (up to 4 disks at the same time)</value></data>
+  <data name="Col_Check" xml:space="preserve"><value>Erase</value></data>
+  <data name="Status_Running" xml:space="preserve"><value>Running now</value></data>
+  <data name="Status_NasLocked" xml:space="preserve"><value>NAS signature found (extra check needed)</value></data>
+  <data name="Jobs_Empty" xml:space="preserve"><value>Tick the disks to erase and press "Erase...". Progress for each disk appears here (up to 4 at once).</value></data>
+  <data name="Jobs_Slots" xml:space="preserve"><value>Running {0} / {1}</value></data>
+  <data name="Job_DryTag" xml:space="preserve"><value>[dry run]</value></data>
+  <data name="Btn_JobCancel" xml:space="preserve"><value>Stop</value></data>
+  <data name="Btn_JobLog" xml:space="preserve"><value>Log</value></data>
+  <data name="Msg_SelectDisks" xml:space="preserve"><value>Tick the disks to erase (up to 4).</value></data>
+  <data name="Msg_AlreadyRunning" xml:space="preserve"><value>This disk is already running.</value></data>
+  <data name="Msg_TooMany" xml:space="preserve"><value>Up to {0} disks can run at the same time. Running: {1}, ticked: {2}.</value></data>
+  <data name="DevGuard_Refused" xml:space="preserve"><value>Development guard: these disks are not in devWriteAllowSerials, so they cannot be written. Only a dry run is possible.
+
+{0}</value></data>
+  <data name="Msg_ConfirmCancel" xml:space="preserve"><value>Stop this disk now? The result will be "cancelled" and the disk will be left partly overwritten.
+
+{0}</value></data>
+  <data name="Msg_CloseWhileRunning" xml:space="preserve"><value>Erasing is in progress. Wait until every disk finishes, or stop them first.</value></data>
+  <data name="Confirm_WarningN" xml:space="preserve"><value>ALL DATA ON THE {0} DISK(S) BELOW WILL BE DESTROYED. This cannot be undone.</value></data>
+  <data name="Confirm_TypeWord" xml:space="preserve"><value>To confirm, type  erase  (or 消去). Pasting is disabled.</value></data>
+  <data name="Confirm_NasCheck" xml:space="preserve"><value>A disk with NAS (Linux RAID/LVM) partitions is included. I confirm it was removed from a NAS and is no longer needed (it is not a disk still used in a NAS).</value></data>
+  <data name="Footer_Release" xml:space="preserve"><value>EraseStand {0} (public beta, no warranty)   Dry run (no writes) is ON by default. Uncheck it to really erase.   Download page: {1}</value></data>
+  <data name="Btn_Smart" xml:space="preserve"><value>Check SMART</value></data>
+  <data name="Btn_JobReport" xml:space="preserve"><value>Certificate / SMART</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Msg_SmartNotAllowed" xml:space="preserve"><value>SMART is not read from excluded or protected disks.</value></data>
+  <data name="Smart_Unavailable" xml:space="preserve"><value>SMART: not available. Some USB docks and enclosures block SMART. Connect the disk directly via SATA, or use a dock that passes ATA commands through (erasure still works).</value></data>
+  <data name="Smart_Summary" xml:space="preserve"><value>SMART: available ({0})
+  Health (reference): {1}   Power-on hours: {2}   Power cycles: {3}   Temperature: {4} °C</value></data>
+  <data name="Smart_SummaryAta" xml:space="preserve"><value>  Reallocated (05): {0}   Pending (C5): {1}   Uncorrectable (C6): {2}   CRC errors (C7): {3}</value></data>
+  <data name="Smart_SummaryNvme" xml:space="preserve"><value>  Percentage used: {0} %   Available spare: {1} %   Media errors: {2}</value></data>
+  <data name="Smart_Reference" xml:space="preserve"><value>  * Health is for reference only and is not a guarantee.</value></data>
+  <data name="Cert_Title" xml:space="preserve"><value>Certificate and SMART report</value></data>
+  <data name="Cert_Operator" xml:space="preserve"><value>Performed by (name or business name)</value></data>
+  <data name="Cert_OperatorNote" xml:space="preserve"><value>Leave blank to show "not entered". It appears on the public certificate as entered.</value></data>
+  <data name="Cert_Mask" xml:space="preserve"><value>How to hide serial number / WWN (public copy)</value></data>
+  <data name="Cert_MaskAll" xml:space="preserve"><value>Hide completely (recommended)</value></data>
+  <data name="Cert_MaskLast4" xml:space="preserve"><value>Show only the last 4 characters</value></data>
+  <data name="Cert_Language" xml:space="preserve"><value>Language of the certificate and SMART report</value></data>
+  <data name="Cert_DateSealed" xml:space="preserve"><value>Register the record fingerprint with DateSealed and put its URL and QR code on the certificate (optional)</value></data>
+  <data name="Cert_DateSealedNote" xml:space="preserve"><value>Only the SHA-256 (64 characters) of the public record is sent. Model, serial number, PC name and so on are not sent. Under DateSealed's terms, the sender's IP address is kept on its server for 30 days. You will be asked to confirm before sending.</value></data>
+  <data name="Cert_DateSealedDry" xml:space="preserve"><value>Dry-run records cannot be registered with DateSealed.</value></data>
+  <data name="Cert_Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Cert_OpenFolder" xml:space="preserve"><value>Open output folder</value></data>
+  <data name="Cert_PreviewCert" xml:space="preserve"><value>Certificate (public)</value></data>
+  <data name="Cert_PreviewSmart" xml:space="preserve"><value>SMART report</value></data>
+  <data name="Cert_PreviewNote" xml:space="preserve"><value>Preview (exported at 1080 px and 2x)</value></data>
+  <data name="Cert_PreviewFailed" xml:space="preserve"><value>Could not create the preview: {0}</value></data>
+  <data name="Cert_Done" xml:space="preserve"><value>Exported to: {0}</value></data>
+  <data name="Cert_ExportFailed" xml:space="preserve"><value>Export failed.
+
+{0}</value></data>
+  <data name="DS_Confirm" xml:space="preserve"><value>The following value will be sent to DateSealed. Continue?
+
+Value (SHA-256 of the public record):
+{0}
+
+Destination: {1}
+
+- Model, serial number, PC name and log contents are not sent.
+- Under DateSealed's terms, the sender's IP address is kept on its server for 30 days (then archived for up to 13 months).
+- It only shows that a record with this fingerprint existed at that time. It does not prove that the erasure took place or anything about the disk.</value></data>
+  <data name="DS_Sending" xml:space="preserve"><value>Sending to DateSealed...</value></data>
+  <data name="DS_Failed" xml:space="preserve"><value>Registration with DateSealed failed.
+
+{0}
+
+Export without DateSealed (images only)?</value></data>
+  <data name="DS_Done" xml:space="preserve"><value>DateSealed: {0}</value></data>
+  <data name="DS_RateLimited" xml:space="preserve"><value>DateSealed rate limit reached (10 per hour, 50 per day). Please wait.</value></data>
+  <data name="Rep_Hidden" xml:space="preserve"><value>hidden</value></data>
+  <data name="Rep_CertTitle" xml:space="preserve"><value>Certificate of Data Erasure</value></data>
+  <data name="Rep_CertNo" xml:space="preserve"><value>Certificate No.</value></data>
+  <data name="Rep_PrivateBanner" xml:space="preserve"><value>Private copy: identifiers are shown in full. Do not publish or attach to listings.</value></data>
+  <data name="Rep_DryRunBanner" xml:space="preserve"><value>Dry-run record (no writes). This disk was NOT erased.</value></data>
+  <data name="Rep_SmartDryNote" xml:space="preserve"><value>SMART read during a dry run (the disk was not erased).</value></data>
+  <data name="Rep_Result" xml:space="preserve"><value>Result</value></data>
+  <data name="Rep_Result_Passed" xml:space="preserve"><value>Passed: whole area overwritten and fully read back with matching data</value></data>
+  <data name="Rep_Result_Passed_Sample" xml:space="preserve"><value>Passed: whole area overwritten, about 10% read back with matching data</value></data>
+  <data name="Rep_Result_Incomplete" xml:space="preserve"><value>Incomplete: some sectors could not be written, read or matched — not a pass</value></data>
+  <data name="Rep_Result_Cancelled" xml:space="preserve"><value>Cancelled: stopped before completion — not erased</value></data>
+  <data name="Rep_Result_Failed" xml:space="preserve"><value>Failed: not erased</value></data>
+  <data name="Rep_Result_DryRunCompleted" xml:space="preserve"><value>Dry run completed: read only, not erased</value></data>
+  <data name="Rep_SecWork" xml:space="preserve"><value>Performed</value></data>
+  <data name="Rep_SecMedia" xml:space="preserve"><value>Media</value></data>
+  <data name="Rep_SecMethod" xml:space="preserve"><value>Method</value></data>
+  <data name="Rep_SecResult" xml:space="preserve"><value>Details</value></data>
+  <data name="Rep_SecSmart" xml:space="preserve"><value>SMART (summary)</value></data>
+  <data name="Rep_SecSmartSummary" xml:space="preserve"><value>Summary (before and after erasure)</value></data>
+  <data name="Rep_SecFingerprint" xml:space="preserve"><value>Tool and fingerprints</value></data>
+  <data name="Rep_SecCheck" xml:space="preserve"><value>Links</value></data>
+  <data name="Rep_SecNotes" xml:space="preserve"><value>Notes</value></data>
+  <data name="Rep_Operator" xml:space="preserve"><value>Performed by</value></data>
+  <data name="Rep_OperatorBlank" xml:space="preserve"><value>not entered</value></data>
+  <data name="Rep_Started" xml:space="preserve"><value>Started</value></data>
+  <data name="Rep_Ended" xml:space="preserve"><value>Finished</value></data>
+  <data name="Rep_Elapsed" xml:space="preserve"><value>Duration</value></data>
+  <data name="Rep_Vendor" xml:space="preserve"><value>Vendor</value></data>
+  <data name="Rep_Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Rep_Firmware" xml:space="preserve"><value>Firmware</value></data>
+  <data name="Rep_Capacity" xml:space="preserve"><value>Capacity</value></data>
+  <data name="Rep_Type" xml:space="preserve"><value>Type / interface</value></data>
+  <data name="Rep_Serial" xml:space="preserve"><value>Serial number</value></data>
+  <data name="Rep_Wwn" xml:space="preserve"><value>WWN</value></data>
+  <data name="Rep_MethodLabel" xml:space="preserve"><value>Method</value></data>
+  <data name="Rep_MethodValue" xml:space="preserve"><value>Single overwrite pass following the Clear method of NIST SP 800-88 Rev.2</value></data>
+  <data name="Rep_MethodDry" xml:space="preserve"><value>Dry run (no writes, read only)</value></data>
+  <data name="Rep_Pattern" xml:space="preserve"><value>Pattern</value></data>
+  <data name="Rep_PatternRandom" xml:space="preserve"><value>Pseudo-random (seed {0})</value></data>
+  <data name="Rep_PatternZero" xml:space="preserve"><value>Fixed 0x00</value></data>
+  <data name="Rep_Verify" xml:space="preserve"><value>Verification</value></data>
+  <data name="Rep_VerifyFull" xml:space="preserve"><value>Full read-back comparison</value></data>
+  <data name="Rep_VerifySample" xml:space="preserve"><value>Sampled read-back comparison (about 10%)</value></data>
+  <data name="Rep_Hpa" xml:space="preserve"><value>HPA / DCO</value></data>
+  <data name="Rep_HpaValue" xml:space="preserve"><value>Not checked (not supported in this version)</value></data>
+  <data name="Rep_Written" xml:space="preserve"><value>Bytes written</value></data>
+  <data name="Rep_Verified" xml:space="preserve"><value>Bytes read back</value></data>
+  <data name="Rep_Errors" xml:space="preserve"><value>Error sectors</value></data>
+  <data name="Rep_ErrorsValue" xml:space="preserve"><value>write {0} / read {1} / mismatch {2}</value></data>
+  <data name="Rep_Tool" xml:space="preserve"><value>Tool</value></data>
+  <data name="Rep_LogHash" xml:space="preserve"><value>Log fingerprint (SHA-256)</value></data>
+  <data name="Rep_RecordHash" xml:space="preserve"><value>Record fingerprint (SHA-256)</value></data>
+  <data name="Rep_DateSealed" xml:space="preserve"><value>DateSealed timestamp</value></data>
+  <data name="Rep_DateSealedNote" xml:space="preserve"><value>Shows that a record with this fingerprint existed at {0}.</value></data>
+  <data name="Rep_DistPage" xml:space="preserve"><value>Download page</value></data>
+  <data name="Rep_DistNote" xml:space="preserve"><value>About this tool and where to get it</value></data>
+  <data name="Rep_Notes" xml:space="preserve"><value>- This certificate is an image of the record of an erasure the user performed with EraseStand. It followed the Clear method of NIST SP 800-88 Rev.2 but is not certified by any third party.
+- Overwriting may not reach SSD spare areas or areas hidden by HPA/DCO.
+- The record fingerprint is the SHA-256 of the public record (JSON) exported with this certificate. A DateSealed timestamp only shows that the record existed at that time; it does not prove that the erasure took place or anything about the disk. DateSealed is not a third-party certification.</value></data>
+  <data name="Rep_MaskNote" xml:space="preserve"><value>- Serial number and WWN are hidden.</value></data>
+  <data name="Rep_MaskNoteLast4" xml:space="preserve"><value>- Only the last 4 characters of the serial number and WWN are shown.</value></data>
+  <data name="Rep_Footer" xml:space="preserve"><value>Created with {0} {1}   {2}</value></data>
+  <data name="Rep_SmartTitle" xml:space="preserve"><value>SMART Report</value></data>
+  <data name="Rep_SmartMethod" xml:space="preserve"><value>Read via</value></data>
+  <data name="Rep_Retrieved" xml:space="preserve"><value>Read at</value></data>
+  <data name="Rep_Item" xml:space="preserve"><value>Item</value></data>
+  <data name="Rep_Before" xml:space="preserve"><value>Before</value></data>
+  <data name="Rep_After" xml:space="preserve"><value>After</value></data>
+  <data name="Rep_SmartNA" xml:space="preserve"><value>n/a</value></data>
+  <data name="Rep_Health" xml:space="preserve"><value>Health (reference)</value></data>
+  <data name="Rep_Health_Good" xml:space="preserve"><value>Good</value></data>
+  <data name="Rep_Health_Caution" xml:space="preserve"><value>Caution</value></data>
+  <data name="Rep_Health_Bad" xml:space="preserve"><value>Bad</value></data>
+  <data name="Rep_Health_Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Rep_PowerOnHours" xml:space="preserve"><value>Power-on hours</value></data>
+  <data name="Rep_HoursValue" xml:space="preserve"><value>{0} h</value></data>
+  <data name="Rep_PowerCycles" xml:space="preserve"><value>Power cycles</value></data>
+  <data name="Rep_Temperature" xml:space="preserve"><value>Temperature</value></data>
+  <data name="Rep_Reallocated" xml:space="preserve"><value>Reallocated sectors (05)</value></data>
+  <data name="Rep_Pending" xml:space="preserve"><value>Pending sectors (C5)</value></data>
+  <data name="Rep_Uncorrectable" xml:space="preserve"><value>Uncorrectable sectors (C6)</value></data>
+  <data name="Rep_Crc" xml:space="preserve"><value>CRC errors (C7)</value></data>
+  <data name="Rep_PercentUsed" xml:space="preserve"><value>Percentage used</value></data>
+  <data name="Rep_Spare" xml:space="preserve"><value>Available spare (threshold)</value></data>
+  <data name="Rep_MediaErrors" xml:space="preserve"><value>Media errors</value></data>
+  <data name="Rep_DataWritten" xml:space="preserve"><value>Total data written</value></data>
+  <data name="Rep_Attributes" xml:space="preserve"><value>SMART attributes</value></data>
+  <data name="Rep_ColId" xml:space="preserve"><value>ID</value></data>
+  <data name="Rep_ColName" xml:space="preserve"><value>Name</value></data>
+  <data name="Rep_ColCur" xml:space="preserve"><value>Value</value></data>
+  <data name="Rep_ColWorst" xml:space="preserve"><value>Worst</value></data>
+  <data name="Rep_ColThr" xml:space="preserve"><value>Threshold</value></data>
+  <data name="Rep_ColRaw" xml:space="preserve"><value>Raw</value></data>
+  <data name="Rep_SmartUnavailable" xml:space="preserve"><value>SMART could not be read. Some USB docks and enclosures block SMART. Connect the disk directly via SATA, or use a dock that passes ATA commands through.</value></data>
+  <data name="Rep_SmartNote" xml:space="preserve"><value>- Health is derived mechanically from SMART values for reference only. It does not guarantee the condition or future operation of the disk.</value></data>
+  <data name="Rep_DryTitle" xml:space="preserve"><value>Dry-run record</value></data>
+  <data name="Confirm_UnknownMediaWarning" xml:space="preserve"><value>Could not tell whether this is an HDD or an SSD / flash device (some USB enclosures hide this). For an HDD this is fine. For an SSD or flash device, overwriting cannot reach spare areas inside the device, so old data may remain there.</value></data>
+  <data name="Details_Bridge" xml:space="preserve"><value>Connected via: {0} (serial reported by the bridge: {1}). Model and serial shown are the drive's own (ATA IDENTIFY).</value></data>
+  <data name="Details_Rotation" xml:space="preserve"><value>Rotation rate: {0}</value></data>
+  <data name="Details_NonRotating" xml:space="preserve"><value>non-rotating (SSD)</value></data>
+  <data name="Job_RemoveHint" xml:space="preserve"><value>— Use "Safely Remove Hardware" and disconnect the finished disk (left connected, other software may keep spinning it up and down).</value></data>
+  <data name="Opt_VerifyNone" xml:space="preserve"><value>None (overwrite only, fastest)</value></data>
+  <data name="Result_WrittenUnverified" xml:space="preserve"><value>WRITTEN (NOT VERIFIED): the overwrite finished with no errors. No read-back comparison was done.</value></data>
+  <data name="Rep_Result_WrittenUnverified" xml:space="preserve"><value>Written, not verified: whole area overwritten, no read-back comparison</value></data>
+  <data name="Rep_VerifyNone" xml:space="preserve"><value>None (overwrite only, no read-back comparison)</value></data>
+  <data name="Rep_NoVerifyNote" xml:space="preserve"><value>- No read-back verification was done, so it was not confirmed that the overwritten data was recorded correctly.</value></data>
+</root>

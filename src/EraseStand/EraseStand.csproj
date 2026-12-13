@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace>EraseStand</RootNamespace>
+    <AssemblyName>EraseStand</AssemblyName>
+    <Version>0.9.3</Version>
+    <Product>EraseStand</Product>
+    <AssemblyTitle>EraseStand</AssemblyTitle>
+    <Description>Disk erasure tool (overwrite + full read-back verification) for Windows</Description>
+    <Authors>Yuki Nakazawa</Authors>
+    <Company>Yuki Nakazawa</Company>
+    <Copyright>Copyright (c) 2026 Yuki Nakazawa</Copyright>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en;ja</SatelliteResourceLanguages>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <!-- 公開版はビルドの時刻やパスを埋め込まない -->
+    <Deterministic>true</Deterministic>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <!--
+    開発用ガード（devWriteAllowSerials に登録したディスクにしか書き込めない）。
+    Debug ビルド、または -p:DevGuard=true を付けたビルドだけに入れる。公開版（Release）には入らない。
+  -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug' Or '$(DevGuard)' == 'true'">
+    <DefineConstants>$(DefineConstants);DEV_GUARD</DefineConstants>
+  </PropertyGroup>
+
+  <!-- 配布用：ランタイム同梱の単一ファイル（PRT-03）。dotnet publish -c Release -p:Portable=true -->
+  <PropertyGroup Condition="'$(Portable)' == 'true'">
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <!-- PRT-02：ネイティブ DLL を一時フォルダ（AppData 配下）へ展開しないよう、exe の横に置く -->
+    <IncludeNativeLibrariesForSelfExtract>false</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="10.0.0" />
+    <PackageReference Include="QRCoder" Version="1.6.0" />
+  </ItemGroup>
+
+</Project>
