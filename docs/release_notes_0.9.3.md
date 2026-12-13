@@ -26,4 +26,9 @@ Windows 10 22H2 / 11 (x64)、管理者権限 / administrator rights。.NET の�
 ## SHA-256
 
 `EraseStand-0.9.3-win-x64.SHA256SUMS.txt` を参照してください。 / See the SHA256SUMS file.
-DateSealed: （登録後に URL を記入 / URL to be added after registration）
+| ファイル / File | SHA-256 | DateSealed |
+|---|---|---|
+| `EraseStand-0.9.3-win-x64.zip` | `ee5da3171695a82e0450ed868363f549f6775b17e0a60cc2f04b2dbf73e489b2` | https://datesealed.com/c/2b4a112d3b61d5e0 |
+| `EraseStand.exe` | `6a23f8decf459cd0f50570fe073681a07bd6bb3ba1f8c948f3c78a2360c55391` | https://datesealed.com/c/261717a0e2283b81 |
+
+DateSealed は、このハッシュがその日時に存在したことの時刻証明です。コード署名の代わりではありません。 / DateSealed proves these hashes existed at that time; it is not a code signature.
