@@ -10,7 +10,7 @@
 ・無保証です（MIT ライセンス）。データの消失やその他の損害について、作者は責任を負いません。
 ・消去は NIST SP 800-88 Rev.2 の Clear の方法に沿って行います。第三者機関の認証を受けたものではありません。
 ・SSD の予備領域や HPA／DCO で隠された領域には、上書きが届かないことがあります。
-・これは公開ベータ版（0.9.3）です。必要なデータが入っていないことを確かめたディスクにだけ使ってください。
+・これは公開ベータ版（0.9.4）です。必要なデータが入っていないことを確かめたディスクにだけ使ってください。
 ・消去の前に、ディスクの番号・容量・型番・ボリュームを必ず確かめてください。
 
 同意して続けますか？</value></data>
@@ -129,7 +129,7 @@
   <data name="Confirm_SsdWarning" xml:space="preserve"><value>SSD／フラッシュのようです。上書きでは装置内部の予備領域に届かず、古いデータが残る可能性があります。SSD には Purge（Secure Erase／Sanitize など）が望ましいですが、この版には入っていません。</value></data>
   <data name="Confirm_Execute" xml:space="preserve"><value>実行</value></data>
   <data name="Confirm_Mismatch" xml:space="preserve"><value>入力が一致しません。何も実行していません。</value></data>
-  <data name="AppTitle" xml:space="preserve"><value>EraseStand 0.9.3（公開ベータ）</value></data>
+  <data name="AppTitle" xml:space="preserve"><value>EraseStand 0.9.4（公開ベータ）</value></data>
   <data name="Header_Progress" xml:space="preserve"><value>進捗（最大 4 台を同時に実行）</value></data>
   <data name="Col_Check" xml:space="preserve"><value>消去</value></data>
   <data name="Status_Running" xml:space="preserve"><value>実行中</value></data>

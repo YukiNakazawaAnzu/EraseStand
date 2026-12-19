@@ -1,5 +1,5 @@
 ﻿==============================================================================
-  EraseStand 0.9.3 (public beta)
+  EraseStand 0.9.4 (public beta)
   Free Windows tool to overwrite HDDs, SSDs and USB drives, with optional read-back verification
 ==============================================================================
 
@@ -7,7 +7,7 @@ Author   : Yuki Nakazawa
 License  : MIT License (no warranty; see LICENSE.txt)
 Website  : https://nkzw.jp/erasestand/
 Source   : https://github.com/YukiNakazawaAnzu/EraseStand
-Contact  : GitHub Issues (source page above) or the contact page of https://nkzw.jp/
+Contact  : support@nkzw.jp, or GitHub Issues (source page above)
 
 
 ------------------------------------------------------------------------------
@@ -152,7 +152,7 @@ You can confirm that the download has not been altered by comparing its SHA-256
 with the value on the website and GitHub Releases, and with its DateSealed timestamp.
 
   PowerShell:
-    Get-FileHash .\EraseStand-0.9.3-win-x64.zip -Algorithm SHA256
+    Get-FileHash .\EraseStand-0.9.4-win-x64.zip -Algorithm SHA256
 
 
 ------------------------------------------------------------------------------
@@ -169,6 +169,9 @@ THIRD-PARTY-NOTICES.txt        licenses of the included third-party software
 ------------------------------------------------------------------------------
 CHANGES
 ------------------------------------------------------------------------------
+
+0.9.4 (December 2026) public beta
+  - Added an email contact (support@nkzw.jp). The program works the same as 0.9.3.
 
 0.9.3 (December 2026) public beta
   - Added "no verification" and made it the default (saves about 12 hours on 8 TB).

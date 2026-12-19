@@ -4,11 +4,11 @@ HDD・SSD・USB メモリを上書きで消去し、必要なら読み戻して�
 
 Free Windows tool that overwrites HDDs, SSDs and USB drives and verifies them by full read-back. Up to 4 disks at a time, with before/after SMART reports and erasure certificates (PNG/PDF). [English README](docs/README_en.txt)
 
-> **0.9.3 は公開ベータです。** 無保証（MIT ライセンス）。消去したデータは元に戻せません。消去は NIST SP 800-88 Rev.2 の Clear の方法に沿って行いますが、第三者機関の認証は受けていません。
+> **0.9.4 は公開ベータです。** 無保証（MIT ライセンス）。消去したデータは元に戻せません。消去は NIST SP 800-88 Rev.2 の Clear の方法に沿って行いますが、第三者機関の認証は受けていません。
 
 ## ダウンロード
 
-- [Releases](https://github.com/YukiNakazawaAnzu/EraseStand/releases) から `EraseStand-0.9.3-win-x64.zip` を入手し、展開して `EraseStand.exe` を実行します。
+- [Releases](https://github.com/YukiNakazawaAnzu/EraseStand/releases) から `EraseStand-0.9.4-win-x64.zip` を入手し、展開して `EraseStand.exe` を実行します。
 - 配布ページ：<https://nkzw.jp/erasestand/>
 - コード署名をしていないため、SmartScreen の警告が出ることがあります。zip の SHA-256 は Releases に載せています。
 
@@ -46,4 +46,4 @@ dotnet build src/EraseStand -c Release
 
 ## 問い合わせ
 
-[Issues](https://github.com/YukiNakazawaAnzu/EraseStand/issues) または <https://nkzw.jp/> のお問い合わせからお願いします。
+メール support@nkzw.jp か、[Issues](https://github.com/YukiNakazawaAnzu/EraseStand/issues) からお願いします。

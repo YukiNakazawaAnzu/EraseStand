@@ -10,7 +10,7 @@
 - Provided "AS IS" without warranty of any kind (MIT License). The author is not liable for any data loss or damage.
 - Erasure follows the Clear method of NIST SP 800-88 Rev.2. It is not certified by any third party.
 - Overwriting may not reach SSD spare areas or areas hidden by HPA/DCO.
-- This is a public beta (0.9.3). Use it only on disks you have confirmed hold nothing you need.
+- This is a public beta (0.9.4). Use it only on disks you have confirmed hold nothing you need.
 - Before erasing, always check the disk number, capacity, model and volumes.
 
 Do you agree and continue?</value></data>
@@ -129,7 +129,7 @@ Serial: {1}</value></data>
   <data name="Confirm_SsdWarning" xml:space="preserve"><value>This looks like an SSD or flash device. Overwriting cannot reach spare areas inside the device, so old data may remain there. Purge (e.g. Secure Erase / Sanitize) is preferable for SSDs; it is not available in this version.</value></data>
   <data name="Confirm_Execute" xml:space="preserve"><value>Start</value></data>
   <data name="Confirm_Mismatch" xml:space="preserve"><value>The input does not match. Nothing was done.</value></data>
-  <data name="AppTitle" xml:space="preserve"><value>EraseStand 0.9.3 (public beta)</value></data>
+  <data name="AppTitle" xml:space="preserve"><value>EraseStand 0.9.4 (public beta)</value></data>
   <data name="Header_Progress" xml:space="preserve"><value>Progress (up to 4 disks at the same time)</value></data>
   <data name="Col_Check" xml:space="preserve"><value>Erase</value></data>
   <data name="Status_Running" xml:space="preserve"><value>Running now</value></data>
